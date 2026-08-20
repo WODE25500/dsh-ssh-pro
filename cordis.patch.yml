@@ -1,0 +1,12 @@
+# dsh-ssh-pro bundle patch layer.
+# Add `dsh-ssh-pro` to a profile's bundles, or use a local overlay:
+#   pnpm dsh web --patch ./dsh-ssh-pro/cordis.patch.yml
+
+- insert:
+    - id: ssh-pro
+      name: './src/index.js'
+      # config:
+      #   storePath: ~/.dsh/dsh-ssh.json
+      #   sshConfigPath: ~/.ssh/config
+      #   knownHostsPath: ~/.ssh/known_hosts
+      #   timeoutMs: 30000
